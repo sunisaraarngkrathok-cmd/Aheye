@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อ๊ะอายบิงซู | A-Eye Bingsu - ความหวานที่ลงตัว</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-cream: #FFF8F0;
+            --pastel-orange: #FFB37C;
+            --peach: #FFD1C1;
+            --yellow: #FFE494;
+            --black: #1A1A1A;
+            --border-width: 4px;
+            --shadow: 6px 6px 0px var(--black);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Prompt', sans-serif; }
+        body { background-color: var(--bg-cream); color: var(--black); overflow-x: hidden; }
+        
+        /* Navigation */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 8%; background: var(--bg-cream); border-bottom: var(--border-width) solid var(--black);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 28px; font-weight: 800; text-transform: uppercase; color: var(--black); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+        .logo span { background: var(--yellow); padding: 2px 10px; border: 2px solid var(--black); border-radius: 8px; box-shadow: 3px 3px 0px var(--black); }
+        .nav-links { display: flex; gap: 20px; list-style: none; }
+        .nav-links a {
+            text-decoration: none; color: var(--black); font-weight: 600; font-size: 16px;
+            padding: 8px 16px; border-radius: 12px; transition: all 0.2s ease;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            background: var(--pastel-orange); border: 2px solid var(--black); box-shadow: 3px 3px 0px var(--black);
+            transform: translate(-2px, -2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 80px 8%;
+            align-items: center; min-height: 80vh; position: relative;
+        }
+        .hero-content h1 { font-size: clamp(40px, 6vw, 72px); font-weight: 800; line-height: 1.1; margin-bottom: 20px; }
+        .hero-content h1 span { background: var(--yellow); padding: 0 10px; border: var(--border-width) solid var(--black); box-shadow: var(--shadow); display: inline-block; transform: rotate(-2deg); }
+        .hero-content p { font-size: 18px; margin-bottom: 30px; font-weight: 400; }
+        .btn {
+            display: inline-block; background: var(--pastel-orange); color: var(--black);
+            padding: 16px 32px; font-size: 18px; font-weight: 800; text-decoration: none;
+            border: var(--border-width) solid var(--black); border-radius: 16px;
+            box-shadow: var(--shadow); transition: all 0.2s ease;
+        }
+        .btn:hover { transform: translate(-4px, -4px); box-shadow: 10px 10px 0px var(--black); background: var(--yellow); }
+
+        /* Abstract Collage Hero Image */
+        .hero-collage { position: relative; height: 400px; }
+        .card-shape {
+            position: absolute; width: 280px; height: 350px; background: var(--peach);
+            border: var(--border-width) solid var(--black); border-radius: 24px; box-shadow: var(--shadow);
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            font-weight: 800; font-size: 24px; text-align: center; padding: 20px;
+            transition: transform 0.3s ease;
+        }
+        .card-shape:hover { transform: scale(1.05) rotate(2deg); }
+        .c1 { top: 0; left: 10%; background: var(--yellow); transform: rotate(-5deg); z-index: 2; }
+        .c2 { top: 40px; right: 10%; background: var(--pastel-orange); transform: rotate(8deg); z-index: 1; }
+
+        /* Responsive */
+        @media(max-width: 900px) {
+            .hero { grid-template-columns: 1fr; text-align: center; }
+            .nav-links { display: none; }
+            .hero-collage { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">A-Eye <span>Bingsu</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">หน้าแรก</a></li>
+            <li><a href="services.html">เมนูความอร่อย</a></li>
+            <li><a href="work.html">แกลเลอรี</a></li>
+            <li><a href="process.html">เบื้องหลัง</a></li>
+            <li><a href="contact.html">ติดต่อเรา</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ความหวานจัดเต็ม <span>สไตล์โมเดิร์น</span> ท้าให้ลอง!</h1>
+            <p>สัมผัสประสบการณ์บิงซูเกล็ดหิมะนุ่มละมุนลิ้น คัดสรรวัตถุดิบพรีเมียม สดใหม่ อร่อยฟินทุกคำที่ "อ๊ะอายบิงซู"</p>
+            <a href="services.html" class="btn">ดูเมนูทั้งหมด ➔</a>
+        </div>
+        <div class="hero-collage">
+            <div class="card-shape c1">🍧 บิงซูรสมะม่วงน้ำดอกไม้สด</div>
+            <div class="card-shape c2">🍓 สตรอว์เบอร์รีชีสเค้กภูเขาไฟ</div>
+        </div>
+    </section>
+
+</body>
+</html>

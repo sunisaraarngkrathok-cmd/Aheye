@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา | อ๊ะอายบิงซู</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-cream: #FFF8F0;
+            --pastel-orange: #FFB37C;
+            --peach: #FFD1C1;
+            --yellow: #FFE494;
+            --black: #1A1A1A;
+            --border-width: 4px;
+            --shadow: 6px 6px 0px var(--black);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Prompt', sans-serif; }
+        body { background-color: var(--bg-cream); color: var(--black); }
+        
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 8%; background: var(--bg-cream); border-bottom: var(--border-width) solid var(--black);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 28px; font-weight: 800; text-transform: uppercase; color: var(--black); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+        .logo span { background: var(--yellow); padding: 2px 10px; border: 2px solid var(--black); border-radius: 8px; box-shadow: 3px 3px 0px var(--black); }
+        .nav-links { display: flex; gap: 20px; list-style: none; }
+        .nav-links a {
+            text-decoration: none; color: var(--black); font-weight: 600; font-size: 16px;
+            padding: 8px 16px; border-radius: 12px; transition: all 0.2s ease;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            background: var(--pastel-orange); border: 2px solid var(--black); box-shadow: 3px 3px 0px var(--black);
+            transform: translate(-2px, -2px);
+        }
+
+        .container { padding: 60px 8%; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        .section-title { font-size: 42px; font-weight: 800; margin-bottom: 20px; }
+        .section-title span { background: var(--yellow); padding: 0 15px; border: var(--border-width) solid var(--black); box-shadow: var(--shadow); display: inline-block; }
+        
+        .contact-info p { font-size: 18px; margin-bottom: 15px; }
+
+        .contact-form {
+            background: #fff; border: var(--border-width) solid var(--black); border-radius: 20px;
+            box-shadow: var(--shadow); padding: 30px; display: flex; flex-direction: column; gap: 20px;
+        }
+        .form-group label { display: block; font-weight: 800; margin-bottom: 8px; }
+        .form-group input, .form-group textarea {
+            width: 100%; padding: 12px 16px; border: 3px solid var(--black); border-radius: 12px;
+            font-family: 'Prompt', sans-serif; font-size: 16px; background: var(--bg-cream);
+        }
+        .btn {
+            background: var(--pastel-orange); color: var(--black); padding: 14px; font-size: 18px;
+            font-weight: 800; border: var(--border-width) solid var(--black); border-radius: 12px;
+            box-shadow: var(--shadow); cursor: pointer; transition: all 0.2s ease; text-align: center;
+        }
+        .btn:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0px var(--black); background: var(--yellow); }
+
+        @media(max-width: 900px) {
+            .container { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">A-Eye <span>Bingsu</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="services.html">เมนูความอร่อย</a></li>
+            <li><a href="work.html">แกลเลอรี</a></li>
+            <li><a href="process.html">เบื้องหลัง</a></li>
+            <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="contact-info">
+            <h1 class="section-title">แวะมาฟินกับ <span>อ๊ะอายบิงซู</span></h1>
+            <p>📍 <strong>สาขาหลัก:</strong> ย่านใจกลางเมือง (เปิดทุกวัน 11.00 - 22.00 น.)</p>
+            <p>📞 <strong>โทรศัพท์:</strong> 089-123-4567</p>
+            <p>💬 <strong>Line Official:</strong> @aeyebingsu</p>
+        </div>
+
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('ส่งข้อความสำเร็จ!');">
+            <h3 style="font-size: 24px; font-weight: 800;">ส่งข้อความถึงเรา</h3>
+            <div class="form-group">
+                <label>ชื่อของคุณ</label>
+                <input type="text" placeholder="กรอกชื่อของคุณ" required>
+            </div>
+            <div class="form-group">
+                <label>เบอร์โทรศัพท์</label>
+                <input type="tel" placeholder="กรอกเบอร์โทรศัพท์" required>
+            </div>
+            <div class="form-group">
+                <label>ข้อความ / สอบถามเพิ่มเติม</label>
+                <textarea rows="4" placeholder="พิมพ์ข้อความที่นี่..." required></textarea>
+            </div>
+            <button type="submit" class="btn">ส่งข้อความ ➔</button>
+        </form>
+    </div>
+
+</body>
+</html>

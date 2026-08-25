@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เมนูความอร่อย | อ๊ะอายบิงซู</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-cream: #FFF8F0;
+            --pastel-orange: #FFB37C;
+            --peach: #FFD1C1;
+            --yellow: #FFE494;
+            --black: #1A1A1A;
+            --border-width: 4px;
+            --shadow: 6px 6px 0px var(--black);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Prompt', sans-serif; }
+        body { background-color: var(--bg-cream); color: var(--black); }
+        
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 8%; background: var(--bg-cream); border-bottom: var(--border-width) solid var(--black);
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 28px; font-weight: 800; text-transform: uppercase; color: var(--black); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+        .logo span { background: var(--yellow); padding: 2px 10px; border: 2px solid var(--black); border-radius: 8px; box-shadow: 3px 3px 0px var(--black); }
+        .nav-links { display: flex; gap: 20px; list-style: none; }
+        .nav-links a {
+            text-decoration: none; color: var(--black); font-weight: 600; font-size: 16px;
+            padding: 8px 16px; border-radius: 12px; transition: all 0.2s ease;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            background: var(--pastel-orange); border: 2px solid var(--black); box-shadow: 3px 3px 0px var(--black);
+            transform: translate(-2px, -2px);
+        }
+
+        .container { padding: 60px 8%; }
+        .section-title { font-size: 42px; font-weight: 800; margin-bottom: 40px; text-align: center; }
+        .section-title span { background: var(--peach); padding: 0 15px; border: var(--border-width) solid var(--black); box-shadow: var(--shadow); }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        
+        .menu-card {
+            background: #fff; border: var(--border-width) solid var(--black); border-radius: 20px;
+            box-shadow: var(--shadow); padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
+            transition: all 0.2s ease;
+        }
+        .menu-card:hover { transform: translate(-4px, -4px); box-shadow: 10px 10px 0px var(--black); }
+        .menu-card h3 { font-size: 24px; font-weight: 800; margin-bottom: 10px; }
+        .menu-card p { font-size: 15px; margin-bottom: 20px; color: #444; }
+        .price-tag {
+            align-self: flex-start; background: var(--yellow); padding: 6px 16px;
+            font-weight: 800; border: 2px solid var(--black); border-radius: 10px; box-shadow: 3px 3px 0px var(--black);
+        }
+        @media(max-width: 900px) { .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">A-Eye <span>Bingsu</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">หน้าแรก</a></li>
+            <li><a href="services.html" class="active">เมนูความอร่อย</a></li>
+            <li><a href="work.html">แกลเลอรี</a></li>
+            <li><a href="process.html">เบื้องหลัง</a></li>
+            <li><a href="contact.html">ติดต่อเรา</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 class="section-title">เมนูแนะนำ <span>ยอดฮิต</span></h1>
+        
+        <div class="grid">
+            <div class="menu-card">
+                <div>
+                    <h3>🥭 มะม่วงโยเกิร์ตภูเขาไฟ</h3>
+                    <p>บิงซูเกล็ดหิมรสนมสด เสิร์ฟพร้อมเนื้อมะม่วงน้ำดอกไม้สุกหวานฉ่ำ ราดซอสมะม่วงเข้มข้น</p>
+                </div>
+                <div class="price-tag">159.-</div>
+            </div>
+
+            <div class="menu-card">
+                <div>
+                    <h3>🍓 สตรอว์เบอร์รีชีสเค้ก</h3>
+                    <p>สตรอว์เบอร์รีสดรสเปรี้ยวอมหวาน ตัดเลี่ยนด้วยชีสเค้กคิวบ์เนื้อแน่นและวิปครีมละมุน</p>
+                </div>
+                <div class="price-tag">179.-</div>
+            </div>
+
+            <div class="menu-card">
+                <div>
+                    <h3>🍫 ช็อกโกแลตดูไบพรีเมียม</h3>
+                    <p class=""></p>บิงซูช็อกโกแลตเข้มข้น ท็อปด้วยค나เฟฟกรุบกรอบและซอสดูไบช็อกโกแลตเยิ้มๆ</p>
+                </div>
+                <div class="price-tag">199.-</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
